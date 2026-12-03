@@ -6,7 +6,7 @@
 
 > **⚠️ Project Status**
 >
-> Arcon is under active development. Core cognitive systems are implemented and verified with automated tests (543 passing across 10 workspaces). Runtime integration with Qwen/Qwen3-4B + Arcon V1 LoRA is verified end-to-end. Breaking changes should still be expected as the architecture evolves.
+> Arcon development is paused. Core cognitive systems are implemented and verified with automated tests (543 passing across 10 workspaces). Runtime integration with Qwen/Qwen3-4B + Arcon V1 LoRA is verified end-to-end. Breaking changes should still be expected.
 
 ---
 
@@ -16,7 +16,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-20+-green?logo=node.js)
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-blue)
-![Status](https://img.shields.io/badge/Status-Active%20Development-orange)
+![Status](https://img.shields.io/badge/Status-Paused-orange)
 ![License](https://img.shields.io/github/license/vmDeshpande/Arcon)
 ![GitHub stars](https://img.shields.io/github/stars/vmDeshpande/Arcon)
 
